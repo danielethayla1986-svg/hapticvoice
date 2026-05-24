@@ -1,0 +1,157 @@
+/* RESPONSIVO */
+
+@media(max-width:1100px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+
+        padding:25px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:18px;
+    }
+
+    .hero,
+    .sobre-hero,
+    .simulacao{
+        flex-direction:column;
+        text-align:center;
+
+        padding:40px 25px;
+    }
+
+    .hero-text,
+    .hero-image,
+    .sobre-left,
+    .sobre-right,
+    .painel-esquerdo,
+    .painel-direito{
+        width:100%;
+    }
+
+    .hero-text h1,
+    .sobre-left h1{
+        font-size:55px;
+        line-height:60px;
+    }
+
+    .hero-text h2{
+        font-size:38px;
+        line-height:45px;
+    }
+
+    .hero-image img,
+    .sobre-right img{
+        width:100%;
+        max-width:500px;
+
+        margin-top:40px;
+    }
+
+    .buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .mini-info,
+    .objetivo-grid,
+    .funciona-grid,
+    .tec-grid,
+    .info-section{
+        grid-template-columns:1fr;
+    }
+
+    .frequencias{
+        flex-direction:column;
+    }
+
+    .pontos{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .painel-direito{
+        margin-top:40px;
+    }
+
+    .funciona-box,
+    .objetivo-card,
+    .info-card,
+    .tec-card,
+    .card{
+        width:100%;
+    }
+
+    .frase h2{
+        font-size:38px;
+        line-height:50px;
+    }
+
+}
+
+@media(max-width:700px){
+
+    .logo{
+        font-size:28px;
+    }
+
+    nav{
+        display:none;
+    }
+
+    .hero-text h1,
+    .sobre-left h1{
+        font-size:42px;
+        line-height:48px;
+    }
+
+    .hero-text h2{
+        font-size:30px;
+        line-height:38px;
+    }
+
+    .hero-text p,
+    .sobre-left p{
+        font-size:16px;
+        line-height:28px;
+    }
+
+    .btn-primary,
+    .btn-secondary,
+    .painel-btn{
+        width:100%;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    .mini-box,
+    .objetivo-card,
+    .funciona-box,
+    .info-card{
+        padding:22px;
+    }
+
+    .porcentagem{
+        font-size:55px;
+    }
+
+    .painel-esquerdo h1{
+        font-size:38px;
+    }
+
+    .frase h2{
+        font-size:30px;
+        line-height:40px;
+    }
+
+    footer{
+        text-align:center;
+        padding:30px 20px;
+    }
+
+}

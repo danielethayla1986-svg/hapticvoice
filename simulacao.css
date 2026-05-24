@@ -1,0 +1,339 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#020617;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* FUNDO */
+
+body::before{
+    content:'';
+    position:fixed;
+    inset:0;
+
+    background-image:url("https://i.imgur.com/rL8JdCF.png");
+
+    background-size:contain;
+    background-position:right center;
+    background-repeat:no-repeat;
+
+    opacity:0.15;
+    z-index:-1;
+}
+
+/* HEADER */
+
+header{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 80px;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+}
+
+.logo span{
+    color:#00bfff;
+}
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00bfff;
+}
+
+.painel-btn{
+    border:none;
+    padding:14px 28px;
+    border-radius:40px;
+    background:linear-gradient(90deg,#2563eb,#9333ea);
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    box-shadow:0 0 15px #2563eb55;
+}
+
+/* SIMULAÇÃO */
+
+.simulacao{
+    width:90%;
+    min-height:90vh;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+/* ESQUERDA */
+
+.painel-esquerdo{
+    width:48%;
+}
+
+.tag{
+    display:inline-block;
+    padding:10px 22px;
+    border-radius:40px;
+    background:#0f172a;
+    border:1px solid #00bfff55;
+    color:#00bfff;
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+.painel-esquerdo h1{
+    font-size:68px;
+    line-height:78px;
+    margin-bottom:30px;
+}
+
+.painel-esquerdo h1 span{
+    background:linear-gradient(90deg,#00bfff,#9333ea);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.painel-esquerdo p{
+    color:#cbd5e1;
+    line-height:34px;
+    font-size:18px;
+}
+
+/* MICROFONE */
+
+.microfone-box{
+    width:100%;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:25px;
+    margin-top:35px;
+    margin-bottom:30px;
+    border-radius:30px;
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+}
+
+.icone{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    background:#0f172a;
+    border:1px solid #00bfff55;
+    box-shadow:0 0 20px #00bfff33;
+}
+
+/* CARD */
+
+.card{
+    width:100%;
+    padding:30px;
+    margin-bottom:25px;
+    border-radius:30px;
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 25px rgba(37,99,235,0.08);
+}
+
+.top-card{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.top-card h2{
+    font-size:30px;
+}
+
+/* PORCENTAGEM */
+
+.porcentagem{
+    font-size:70px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+/* BARRAS */
+
+.barras{
+    display:flex;
+    align-items:flex-end;
+    gap:8px;
+    height:120px;
+}
+
+.barras span{
+    width:18px;
+    border-radius:20px;
+    background:linear-gradient(to top,#00bfff,#9333ea);
+    animation:pulsar 1.5s infinite alternate;
+}
+
+.barras span:nth-child(1){height:30px;}
+.barras span:nth-child(2){height:40px;}
+.barras span:nth-child(3){height:50px;}
+.barras span:nth-child(4){height:60px;}
+.barras span:nth-child(5){height:70px;}
+.barras span:nth-child(6){height:80px;}
+.barras span:nth-child(7){height:90px;}
+.barras span:nth-child(8){height:100px;}
+.barras span:nth-child(9){height:105px;}
+.barras span:nth-child(10){height:110px;}
+.barras span:nth-child(11){height:115px;}
+.barras span:nth-child(12){height:120px;}
+
+/* FREQUÊNCIAS */
+
+.frequencias{
+    display:flex;
+    gap:20px;
+}
+
+.freq-box{
+    flex:1;
+    padding:20px;
+    border-radius:25px;
+    text-align:center;
+    background:#0f172a;
+    border:1px solid #9333ea33;
+}
+
+.freq-box h3{
+    color:#00bfff;
+    margin-bottom:12px;
+}
+
+.freq-box p{
+    font-size:35px;
+    font-weight:700;
+}
+
+/* DIREITA */
+
+.painel-direito{
+    width:45%;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.painel-direito img{
+    width:550px;
+    max-width:100%;
+    filter:drop-shadow(0 0 25px #00bfff) drop-shadow(0 0 50px #9333ea);
+}
+
+/* STATUS */
+
+.status{
+    position:absolute;
+    top:0;
+    right:0;
+    padding:15px 28px;
+    border-radius:40px;
+    background:#0f172a;
+    border:1px solid #22c55e55;
+    font-weight:600;
+}
+
+.status span{
+    color:#22c55e;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes pulsar{
+    from{opacity:0.5;}
+    to{opacity:1;}
+}
+
+/* ECG (FORA DO MEDIA - CORRETO) */
+
+.ecg-box{
+    width:100%;
+    height:120px;
+    background:#0b0f14;
+    border:1px solid #1f2a35;
+    border-radius:12px;
+    margin-top:20px;
+    overflow:hidden;
+}
+
+#ecgCanvas{
+    width:100%;
+    height:100%;
+    display:block;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1100px){
+
+    header{
+        padding:25px 30px;
+    }
+
+    nav{
+        display:none;
+    }
+
+    .simulacao{
+        flex-direction:column;
+        padding:40px 0;
+    }
+
+    .painel-esquerdo,
+    .painel-direito{
+        width:100%;
+    }
+
+    .painel-esquerdo{
+        text-align:center;
+    }
+
+    .painel-esquerdo h1{
+        font-size:50px;
+        line-height:60px;
+    }
+
+    .frequencias{
+        flex-direction:column;
+    }
+
+    .painel-direito{
+        margin-top:40px;
+    }
+
+    .status{
+        position:relative;
+        margin-bottom:30px;
+    }
+}
